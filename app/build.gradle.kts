@@ -10,11 +10,11 @@ plugins {
 }
 
 android {
-    namespace = "com.todaylab.cleanarchtemplate"
+    namespace = "com.todaylab.example"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.todaylab.cleanarchtemplate"
+        applicationId = "com.todaylab.example"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
