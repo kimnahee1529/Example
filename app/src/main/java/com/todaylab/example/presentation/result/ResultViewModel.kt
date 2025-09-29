@@ -2,8 +2,8 @@ package com.todaylab.example.presentation.result
 
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.viewModelScope
-import com.todaylab.example.domain.usecase.GetBirthDateUseCase
-import com.todaylab.example.domain.usecase.GetLuckyResultByIdUseCase
+import com.todaylab.example.domain.impl.GetBirthDateUseCase
+import com.todaylab.example.domain.impl.GetLuckyResultByIdUseCase
 import com.todaylab.example.presentation.BaseViewModel
 import com.todaylab.example.presentation.result.ResultViewModel.ResultUiState
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -37,6 +37,7 @@ class ResultViewModel
         started = SharingStarted.WhileSubscribed(5000),
         initialValue = ResultUiState()
     )
+
     data class ResultUiState(
 //        val roomList: List<RoomDto> = emptyList(),
         val roomId: Int? = null,

@@ -2,9 +2,9 @@ package com.todaylab.example.presentation.home
 
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.viewModelScope
-import com.todaylab.example.domain.usecase.GetBirthDateUseCase
-import com.todaylab.example.domain.usecase.GetWeatherByLocationUseCase
-import com.todaylab.example.domain.usecase.SaveBirthDateUseCase
+import com.todaylab.example.domain.impl.GetBirthDateUseCase
+import com.todaylab.example.domain.impl.GetWeatherByLocationUseCase
+import com.todaylab.example.domain.impl.SaveBirthDateUseCase
 import com.todaylab.example.presentation.BaseViewModel
 import com.todaylab.example.presentation.home.HomeViewModel.HomeUiState
 import dagger.hilt.android.lifecycle.HiltViewModel
